@@ -1,4 +1,5 @@
-import { useState } from "react";
+import React, { useState } from "react";
+import Judy from "./assets/Judy.jpeg"; // <--- CHANGE THIS to your actual image file name
 import {
   ArrowDown, ArrowUpRight, Code2, Github, Linkedin, Mail,
   Menu, X, Monitor, Database, Smartphone, Instagram
@@ -89,11 +90,18 @@ function App() {
           <div className="hero-topline">PORTFOLIO <span>2026 / 2027</span></div>
           <div className="hero-title-wrap">
             <p className="eyebrow">CREATIVE THINKING. PURPOSEFUL CODE.</p>
-            <h1>SOFTWARE<br /><em>ENGINEER</em></h1>
+            <h1>INFORMATION 
+            <br /><em>SYSTEM</em>
+            <br /><em>MANAGER</em></h1>
             <p className="hero-subtitle"> &amp; WEB DEVELOPER</p>
           </div>
 
-          <div className="hero-art" aria-label="Abstract editorial illustration">
+          <div className="hero-art" aria-label="Profile">
+            {/* Your picture is added here. The CSS class 'profile-pic' will style it */}
+            <img src={Judy} alt="Judy Mbabazi" className="profile-pic" />
+            
+            {/* I kept the abstract art here too, in case you want it. 
+                If you don't want the circles and window, you can delete everything below this line until the closing </div> */}
             <div className="art-orbit orbit-one" />
             <div className="art-orbit orbit-two" />
             <div className="art-window">

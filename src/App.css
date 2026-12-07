@@ -187,3 +187,13 @@ h2 em { color: var(--brown); font-weight: 400; }
   .site-footer { gap: 12px; flex-wrap: wrap; }
   .site-footer span { order: 3; width: 100%; text-align: center; }
 }
+.profile-pic {
+  width: 250px;         /* Adjust the size */
+  height: 250px;        /* Keep it square */
+  border-radius: 50%;   /* Makes it a circle */
+  object-fit: cover;    /* Prevents stretching */
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 10;          /* Ensures it sits on top of the abstract background */
+  border: 4px solid #fff; /* Optional: adds a nice white border */
+}
