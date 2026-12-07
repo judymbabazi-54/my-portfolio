@@ -1,7 +1,7 @@
 import { useState } from "react";
 import {
   ArrowDown, ArrowUpRight, Code2, Github, Linkedin, Mail,
-  Menu, X, Monitor, Database, Smartphone
+  Menu, X, Monitor, Database, Smartphone, Instagram
 } from "lucide-react";
 import "./App.css";
 
@@ -25,7 +25,7 @@ const projects = [
       "An online bookstore concept where readers can explore books and find the titles they need in one place.",
     stack: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
     type: "books",
-    link: "https://github.com/",
+    link: "https://github.com/judymbabazi-54",
     action: "View project"
   },
   {
@@ -36,7 +36,7 @@ const projects = [
       "A service-request and tracking platform concept that helps citizens submit requests and follow their progress.",
     stack: ["React", "JavaScript", "CSS"],
     type: "civic",
-    link: "https://github.com/",
+    link: "https://github.com/judymbabazi-54",
     action: "View project"
   }
 ];
@@ -61,7 +61,7 @@ function App() {
     const message = form.get("message");
     const subject = encodeURIComponent(`Portfolio enquiry from ${name}`);
     const body = encodeURIComponent(`From: ${name}\nEmail: ${email}\n\n${message}`);
-    window.location.href = `mailto:your-email@example.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:judymbabazi54@gmail.com?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -190,9 +190,10 @@ function App() {
             <div>
               <h2>Have an idea?<br /><em>Let's build it.</em></h2>
               <p className="contact-copy">I'm open to learning opportunities, collaborations and conversations about building useful digital products.</p>
-              <a className="email-link" href="mailto:your-email@example.com"><Mail size={17} /> your-email@example.com</a>
+              <a className="email-link" href="mailto:judymbabazi54@gmail.com"><Mail size={17} /> judymbabazi54@gmail.com</a>
               <div className="social-links">
-                <a href="https://github.com/" target="_blank" rel="noreferrer"><Github size={17} /> GitHub <ArrowUpRight size={14} /></a>
+                <a href="https://github.com/judymbabazi-54" target="_blank" rel="noreferrer"><Github size={17} /> GitHub <ArrowUpRight size={14} /></a>
+                <a href="https://www.instagram.com/mbabazi.judy?lqvp=bXBsOGxqb2JxYWli&utm_source=qr" target="_blank" rel="noreferrer"><Instagram size={17} /> Instagram <ArrowUpRight size={14} /></a>
                 <a href="https://linkedin.com/" target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={14} /></a>
               </div>
             </div>
@@ -201,7 +202,7 @@ function App() {
               <label>Your email<input name="email" type="email" placeholder="Email address" required /></label>
               <label>Your message<textarea name="message" rows="4" placeholder="Tell me about your idea..." required /></label>
               <button className="submit-button" type="submit">SEND A MESSAGE <ArrowUpRight size={16} /></button>
-              <small>This form opens your email application. Add your real email address in the code first.</small>
+              <small>This form opens your email application.</small>
             </form>
           </div>
         </section>
